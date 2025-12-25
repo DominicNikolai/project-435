@@ -21,7 +21,6 @@ body {
   cursor: pointer;
 }
 
-/* SVG Mask */
 #svg-mask {
   position: fixed;
   z-index: 2;
