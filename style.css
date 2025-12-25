@@ -1,0 +1,41 @@
+body {
+  height: 100vh;
+  overflow: hidden;
+  margin: 0;
+}
+
+/* Cover */
+.cover__wrap {
+  position: relative;
+  z-index: 1;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.cover__embed {
+  position: absolute;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  cursor: pointer;
+}
+
+/* SVG Mask */
+#svg-mask {
+  position: fixed;
+  z-index: 2;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  fill: blue;
+  mix-blend-mode: overlay;
+  pointer-events: none;
+}
+
+/* SVG internal elements */
+.svg-mask--rect {
+  width: 100%;
+  height: 100%;
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project 1</title>
+    <meta name="google" content="notranslate" />
+    <link rel="shortcut icon" href="assets/favicon.webp" type="image/x-icon" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/gsap.min.js"></script>
+
+
+    <script type="module" src="script.js"></script>
+  </head>
+  <body>
+
+
+
+<div class="cover" id="cover">
+  <div class="cover__wrap">
+    <video class="cover__embed" autoplay playsinline muted loop>
+      <source src="assets/v1.mp4" />
+    </video>
+  </div>
+</div>
+<svg id="svg-mask">
+  <defs>
+    <filter id="svg-mask--blur" x="0" y="0">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="3" />
+    </filter>
+    <mask id="svg-mask--mask">
+      <rect class="svg-mask--rect" fill="white" />
+      <circle class="svg-mask--circle" cx="100" cy="100" r="30" fill="black" filter="url(#svg-mask--blur)"/>
+    </mask>
+  </defs>
+  <rect class="svg-mask--rect" mask="url(#svg-mask--mask)"/>
+</svg>
+
+
+  </body>
+</html>
